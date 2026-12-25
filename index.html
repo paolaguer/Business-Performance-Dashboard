@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Business Performance Dashboard</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Helvetica Neue", Helvetica, Arial, sans-serif;
+            background: #f5f7fa;
+            color: #FFFFFF;
+        }
+
+        header {
+            background: #76b7b2;
+            text-align: center;
+            padding: 22px 15px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        header p {
+            margin: 10px 0 0;
+            font-size: 14px;
+        }
+
+        .dashboard-container {
+            width: 100%;
+            margin: 20px 0 0 0;
+            padding: 0;
+            overflow-x: auto;
+        }
+
+        .dashboard {
+            width: 1600px;
+            margin: 0 auto;
+            padding: 0;
+            background: white;
+        }
+
+        .tableauPlaceholder {
+            width: 1600px;
+            height: 927px;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 22px;
+            }
+
+            .dashboard-container {
+                padding: 5px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Business Performance Dashboard</h1>
+        <p>Interactive Tableau Data Analytics Project</p>
+    </header>
+
+    <main class="dashboard-container">
+
+        <div class="dashboard">
+
+            <div class="tableauPlaceholder" id="tableauViz">
+
+                <object class="tableauViz" style="display:none;">
+
+                    <param name="host_url"
+                           value="https%3A%2F%2Fpublic.tableau.com%2F" />
+
+                    <param name="embed_code_version"
+                           value="3" />
+
+                    <param name="site_root"
+                           value="" />
+
+                    <param name="name"
+                           value="BusinessPerformanceDashboard_17981770590990/Dashboard" />
+
+                    <param name="tabs"
+                           value="no" />
+
+                    <param name="toolbar"
+                           value="no" />
+
+                    <param name="showVizHome"
+                           value="no" />
+
+                </object>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <script>
+        var divElement = document.getElementById('tableauViz');
+
+        var vizElement =
+            divElement.getElementsByTagName('object')[0];
+
+        if (divElement.offsetWidth > 800) {
+            vizElement.style.width = '100%';
+            vizElement.style.height = '927px';
+        }
+        else if (divElement.offsetWidth > 500) {
+            vizElement.style.width = '100%';
+            vizElement.style.height = '927px';
+        }
+        else {
+            vizElement.style.width = '100%';
+            vizElement.style.height = '3277px';
+        }
+
+        var scriptElement = document.createElement('script');
+
+        scriptElement.src =
+            'https://public.tableau.com/javascripts/api/viz_v1.js';
+
+        vizElement.parentNode.insertBefore(
+            scriptElement,
+            vizElement
+        );
+    </script>
+
+</body>
+</html>
